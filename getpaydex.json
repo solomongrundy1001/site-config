@@ -15,19 +15,19 @@
   ],
   "offices": [
     {
+      "title": "Nebraska Office — Omaha",
+      "val": "4601 Catalyst Ct, Omaha, NE 68106",
+      "sub": "Mon–Fri 9am–6pm CT  • +1 (402) 433-0872"
+    },
+    {
       "title": "Iowa Office — Des Moines",
       "val": "100 Market St Unit 602, Des Moines, IA 50309",
-      "sub": "Mon–Fri 9am–6pm CT • +1 (515) 379-5872"
+      "sub": "Mon–Fri 9am–6pm CT"
     },
     {
       "title": "New York Office",
       "val": "W 38th St, New York, NY 10018",
-      "sub": "Mon–Fri 9am–6pm ET • +1 (917) 936-5683"
-    },
-    {
-      "title": "Nebraska Office — Omaha",
-      "val": "4601 Catalyst Ct, Omaha, NE 68106",
-      "sub": "Mon–Fri 9am–6pm CT  • +1 (402) 433-0872"
+      "sub": "Mon–Fri 9am–6pm ET"
     },
     {
       "title": "HQ Office — Geneva",
@@ -36,3 +36,4 @@
     }
   ]
 }
+
